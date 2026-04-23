@@ -1,0 +1,41 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Velvet Ops UI Mockups</title>
+    <style>
+      body { font-family: Inter, Segoe UI, sans-serif; background:#0b0f17; color:#e5e7eb; margin:0; }
+      .wrap { max-width: 980px; margin: 0 auto; padding: 24px; }
+      h1 { margin: 0 0 8px; }
+      .muted { color:#9ca3af; margin-bottom:20px; }
+      .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(240px,1fr)); gap: 14px; }
+      a.card { display:block; background:#121826; border:1px solid #243047; border-radius:12px; padding:14px; color:#e5e7eb; text-decoration:none; }
+      a.card:hover { border-color:#5b8cff; }
+      .tag { display:inline-block; padding:2px 8px; border-radius:999px; background:#1f2a44; color:#a5b4fc; font-size:12px; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <h1>Velvet Ops — UI Mockups</h1>
+      <p class="muted">Concept screens for release planning. Static examples only.</p>
+      <div class="grid">
+        <a class="card" href="inventory.html">
+          <div class="tag">Inventory Ops</div>
+          <h3>Inventory Command Center</h3>
+          <p>Snapshot, finder, restock planning, bazaar pricing pane.</p>
+        </a>
+        <a class="card" href="craft-fish.html">
+          <div class="tag">Craft/Fish</div>
+          <h3>Production Flow Console</h3>
+          <p>Craft queue, fish advisor, time/weather preference panel.</p>
+        </a>
+        <a class="card" href="settings.html">
+          <div class="tag">Settings</div>
+          <h3>Runtime & Safety Controls</h3>
+          <p>API bridge config, dry-run, confirmation and audit settings.</p>
+        </a>
+      </div>
+    </div>
+  </body>
+</html>

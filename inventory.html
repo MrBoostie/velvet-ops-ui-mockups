@@ -1,0 +1,26 @@
+<!doctype html>
+<html><head><meta charset="UTF-8"><title>Inventory Mockup</title>
+<style>
+body{font-family:Inter,Segoe UI,sans-serif;background:#0e1320;color:#e5e7eb;margin:0}
+.wrap{max-width:1100px;margin:0 auto;padding:20px}.row{display:grid;grid-template-columns:2fr 1fr;gap:14px}
+.card{background:#121826;border:1px solid #26334d;border-radius:12px;padding:14px;margin-bottom:14px}
+h2,h3{margin:0 0 8px}table{width:100%;border-collapse:collapse}th,td{border-bottom:1px solid #26334d;padding:8px;text-align:left}
+.badge{padding:2px 8px;border-radius:999px;background:#1f2a44;color:#a5b4fc;font-size:12px}
+</style></head><body><div class="wrap"><h2>Inventory Command Center</h2>
+<div class="row"><div>
+<div class="card"><h3>Container Snapshot <span class="badge">Live</span></h3>
+<table><tr><th>Container</th><th>Used</th><th>Free</th><th>Alerts</th></tr>
+<tr><td>Inventory</td><td>74/80</td><td>6</td><td>⚠ Near full</td></tr>
+<tr><td>Satchel</td><td>61/80</td><td>19</td><td>-</td></tr>
+<tr><td>Sack</td><td>78/80</td><td>2</td><td>⚠ Near full</td></tr>
+</table></div>
+<div class="card"><h3>Restock Planner</h3>
+<table><tr><th>Item</th><th>Current</th><th>Target</th><th>Delta</th><th>Status</th></tr>
+<tr><td>Silent Oil</td><td>4</td><td>12</td><td>+8</td><td>Needs restock</td></tr>
+<tr><td>Prism Powder</td><td>2</td><td>10</td><td>+8</td><td>Needs restock</td></tr>
+<tr><td>Little Worm</td><td>99</td><td>99</td><td>0</td><td>Good</td></tr>
+</table></div>
+</div><div>
+<div class="card"><h3>Finder</h3><p>Query: <code>silent</code></p><p>Inventory slot 1 ×4<br>Satchel slot 9 ×2</p></div>
+<div class="card"><h3>Bazaar Pricing</h3><p>Queued updates: 3</p><p>Dry-run: Off<br>Confirm before apply: On</p><button>Apply Pricing</button></div>
+</div></div></div></body></html>

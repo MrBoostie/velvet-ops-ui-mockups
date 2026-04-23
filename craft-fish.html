@@ -1,0 +1,27 @@
+<!doctype html>
+<html><head><meta charset="UTF-8"><title>Craft/Fish Mockup</title>
+<style>
+body{font-family:Inter,Segoe UI,sans-serif;background:#0e1320;color:#e5e7eb;margin:0}
+.wrap{max-width:1100px;margin:0 auto;padding:20px}.row{display:grid;grid-template-columns:2fr 1fr;gap:14px}
+.card{background:#121826;border:1px solid #26334d;border-radius:12px;padding:14px;margin-bottom:14px}
+h2,h3{margin:0 0 8px}table{width:100%;border-collapse:collapse}th,td{border-bottom:1px solid #26334d;padding:8px;text-align:left}
+.badge{padding:2px 8px;border-radius:999px;background:#1f2a44;color:#a5b4fc;font-size:12px}
+</style></head><body><div class="wrap"><h2>Production Flow Console</h2>
+<div class="row"><div>
+<div class="card"><h3>Craft Queue <span class="badge">Validated</span></h3>
+<table><tr><th>Recipe</th><th>Repeats</th><th>Materials</th><th>State</th></tr>
+<tr><td>Bronze Ingot</td><td>12</td><td>Ready</td><td>Queued</td></tr>
+<tr><td>Iron Ingot</td><td>8</td><td>Missing Ore</td><td>Blocked</td></tr>
+<tr><td>Silver Ingot</td><td>4</td><td>Ready</td><td>Queued</td></tr>
+</table></div>
+<div class="card"><h3>Session Throughput</h3>
+<table><tr><th>Metric</th><th>Value</th></tr>
+<tr><td>Crafts Attempted</td><td>24</td></tr>
+<tr><td>Craft Success Rate</td><td>83%</td></tr>
+<tr><td>Fish Pull Signals</td><td>41</td></tr>
+<tr><td>Fish Release Signals</td><td>9</td></tr>
+</table></div>
+</div><div>
+<div class="card"><h3>Fish Advisor</h3><p>State: <strong>pull</strong></p><p>Reason: Low stamina window</p><p>Fight time: 29s</p></div>
+<div class="card"><h3>Window Monitor</h3><p>Weather: <code>2</code> (preferred)</p><p>Vana hour: <code>14</code> (in range)</p><p>Status: <strong>GO</strong></p></div>
+</div></div></div></body></html>
